@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Game | Coin Game</title>
+    <link rel="stylesheet" href="../shared/global.css">
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <div class="username-section">
+                <span class="username">username</span>
+                <div class="balance-badge">
+                    <img src="assets/coin.svg" alt="coin" class="coin-icon spinning-coin">
+                    <span class="balance" id="balance">12,365</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Spin Card with Colorful Wheel -->
+            <div class="spin-card">
+                <div class="spin-title">
+                    <span>Spin & Win</span>
+                    <div class="color-wheel"></div>
+                </div>
+                <button class="spin-now-btn" id="spinNowBtn">Spin Now</button>
+            </div>
+
+            <!-- Game Start Buttons -->
+            <div class="game-start-section">
+                <button class="game-start-btn primary" id="gameStartBtn">
+                    <span class="btn-text">Game Start!</span>
+                    <span class="btn-glow"></span>
+                </button>
+                <button class="game-start-btn secondary" id="gameStartBtn2">
+                    <span class="btn-text">GameStart!</span>
+                </button>
+            </div>
+
+            <!-- Competitive Dashboard -->
+            <div class="dashboard">
+                <h3>Competitive Dashboard</h3>
+                <div class="score-grid">
+                    <div class="score-card"><span>Username</span><span>3igh86.25</span></div>
+                    <div class="score-card"><span>Username</span><span>LamScore</span></div>
+                    <div class="score-card"><span>Username</span><span>10ghScore</span></div>
+                    <div class="score-card"><span>Username</span><span>28gh7823</span></div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <button class="nav-item" onclick="location.href='../home/index.html'">
+                <div class="nav-icon">🏠</div>
+                <span class="nav-label">Home</span>
+            </button>
+            <button class="nav-item active" onclick="location.href='../game/index.html'">
+                <div class="nav-icon">🎮</div>
+                <span class="nav-label">Game</span>
+                <div class="nav-active-indicator"></div>
+            </button>
+            <button class="nav-item" onclick="location.href='../account/index.html'">
+                <div class="nav-icon">👤</div>
+                <span class="nav-label">Account</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="../shared/utils.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

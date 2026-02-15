@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Spin & Win</title>
+    <link rel="stylesheet" href="../shared/global.css">
+    <link rel="stylesheet" href="spin.css">
+</head>
+<body>
+    <div class="spin-container">
+        <div class="spin-header">
+            <button class="back-btn" onclick="location.href='../game/index.html'">←</button>
+            <h1>Spin & Win</h1>
+            <div class="balance-mini">
+                <img src="assets/coin.svg" alt="coin" class="coin-icon">
+                <span id="balance">12,365</span>
+            </div>
+        </div>
+
+        <!-- Wheel Container (CSS based, no canvas) -->
+        <div class="wheel-wrapper">
+            <div class="wheel" id="wheel">
+                <div class="segment" style="--i:0; --color: #f39c12;">100</div>
+                <div class="segment" style="--i:1; --color: #e67e22;">200</div>
+                <div class="segment" style="--i:2; --color: #3498db;">30</div>
+                <div class="segment" style="--i:3; --color: #9b59b6;">20</div>
+                <div class="segment" style="--i:4; --color: #e74c3c;">500</div>
+                <div class="segment" style="--i:5; --color: #95a5a6;">Try<br>Again</div>
+            </div>
+            <div class="pointer"></div>
+        </div>
+
+        <button class="spin-action-btn" id="spinBtn">SPIN (10 coins)</button>
+        <div class="spin-result" id="result">Click SPIN to start</div>
+
+        <!-- Modals -->
+        <div class="modal-overlay" id="winModal">
+            <div class="modal-content">
+                <img src="assets/coin.svg" alt="coin" class="modal-coin">
+                <h2>🎉 You Won!</h2>
+                <p id="winAmount">100 coins</p>
+                <button class="modal-btn" id="claimWinBtn">Claim & Continue</button>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="tryModal">
+            <div class="modal-content">
+                <img src="assets/coin.svg" alt="coin" class="modal-coin">
+                <h2>😢 Try Again</h2>
+                <p>Better luck next time!</p>
+                <button class="modal-btn" id="tryAgainBtn">Back to Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../shared/utils.js"></script>
+    <script src="spin.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Home | Coin Game</title>
+    <link rel="stylesheet" href="../shared/global.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <div class="username-section">
+                <span class="username">username</span>
+                <div class="balance-badge">
+                    <img src="assets/coin.svg" alt="coin" class="coin-icon spinning-coin">
+                    <span class="balance" id="balance">12,365</span>
+                </div>
+            </div>
+        </div>
+
+        <button class="claim-task-btn" id="claimTaskBtn">
+            <span class="btn-text">Claim Task</span>
+            <div class="btn-glow"></div>
+        </button>
+
+        <div class="tasks-section">
+            <div class="task-card" id="task1">
+                <div class="task-info">
+                    <span class="task-title">Watch Video 1</span>
+                    <span class="task-reward">+50 coins</span>
+                </div>
+                <button class="watch-btn" data-task="1">Watch</button>
+            </div>
+            <div class="task-card" id="task2">
+                <div class="task-info">
+                    <span class="task-title">Watch Video 1</span>
+                    <span class="task-reward">+50 coins</span>
+                </div>
+                <button class="watch-btn" data-task="2">Watch</button>
+            </div>
+            <div class="task-card" id="task3">
+                <div class="task-info">
+                    <span class="task-title">Watch Video 2</span>
+                    <span class="task-reward">+100 coins</span>
+                </div>
+                <button class="watch-btn" data-task="3">Watch</button>
+            </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <nav class="bottom-nav">
+            <button class="nav-item active" onclick="location.href='../home/index.html'">
+                <div class="nav-icon">🏠</div>
+                <span class="nav-label">Home</span>
+                <div class="nav-active-indicator"></div>
+            </button>
+            <button class="nav-item" onclick="location.href='../game/index.html'">
+                <div class="nav-icon">🎮</div>
+                <span class="nav-label">Game</span>
+            </button>
+            <button class="nav-item" onclick="location.href='../account/index.html'">
+                <div class="nav-icon">👤</div>
+                <span class="nav-label">Account</span>
+            </button>
+        </nav>
+    </div>
+
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span id="toastMessage">Task Completed!</span>
+        </div>
+    </div>
+
+    <div class="tick-overlay" id="tickOverlay">
+        <div class="tick-container">
+            <img src="assets/coin.svg" alt="coin" class="tick-coin">
+            <span class="tick-text" id="tickMessage">+50 Coins</span>
+        </div>
+    </div>
+
+    <script src="../shared/utils.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>
